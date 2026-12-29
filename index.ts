@@ -6,6 +6,9 @@ const menuOverlay = document.querySelector<HTMLElement>(".menu-overlay");
 if (headerButton && menuOverlay) {
   headerButton.addEventListener('click', () => {
     let isOpen = document.body.classList.toggle("menu-open");
-    console.log(isOpen)
+    let btnArialabel = headerButton.attributes.getNamedItem("aria-label"); 
+    if (isOpen && btnArialabel) {
+      btnArialabel.value = "Close Menu";
+    }
   })
 }

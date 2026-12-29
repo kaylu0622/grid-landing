@@ -5,8 +5,10 @@ const menuOverlay = document.querySelector<HTMLElement>(".menu-overlay");
 
 if (headerButton && menuOverlay) {
 
-  function closeMenu(){
+  const closeMenu = () => {
     document.body.classList.remove("menu-open");
+    headerButton.setAttribute("aria-label", "Open menu");
+    headerButton.setAttribute("aria-expanded", "false");
   }
 
   headerButton.addEventListener("click", () => {
@@ -15,8 +17,7 @@ if (headerButton && menuOverlay) {
       headerButton.setAttribute("aria-label", "Close menu");
       headerButton.setAttribute("aria-expanded", "true");
     } else {
-      headerButton.setAttribute("aria-label", "Open menu");
-      headerButton.setAttribute("aria-expanded", "false");
+      closeMenu();
     }
   });
 

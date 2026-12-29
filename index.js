@@ -2,9 +2,11 @@
 const headerButton = document.querySelector(".header-button");
 const menuOverlay = document.querySelector(".menu-overlay");
 if (headerButton && menuOverlay) {
-    function closeMenu() {
+    const closeMenu = () => {
         document.body.classList.remove("menu-open");
-    }
+        headerButton.setAttribute("aria-label", "Open menu");
+        headerButton.setAttribute("aria-expanded", "false");
+    };
     headerButton.addEventListener("click", () => {
         const isOpen = document.body.classList.toggle("menu-open");
         if (isOpen) {
@@ -12,8 +14,7 @@ if (headerButton && menuOverlay) {
             headerButton.setAttribute("aria-expanded", "true");
         }
         else {
-            headerButton.setAttribute("aria-label", "Open menu");
-            headerButton.setAttribute("aria-expanded", "false");
+            closeMenu();
         }
     });
     menuOverlay.addEventListener("click", () => {

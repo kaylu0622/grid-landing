@@ -23,5 +23,11 @@ if (headerButton && menuOverlay) {
 
   menuOverlay.addEventListener("click", () => {
     closeMenu();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeMenu();
+    }
   })
 }

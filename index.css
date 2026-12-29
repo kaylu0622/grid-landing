@@ -290,3 +290,13 @@ body.menu-open .menu-overlay {
 .footer-text small {
   font-size: inherit;
 }
+
+@media (max-width: 1024px) {
+  .page-content {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .stats-list {
+    border-top: 1px solid var(--clr-blue-400);
+  }
+}

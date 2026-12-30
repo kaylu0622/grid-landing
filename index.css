@@ -205,17 +205,18 @@ body.menu-open .menu-overlay {
 }
 
 .hero-title {
-  font-size: var(--font-size-1);
+  font-size: clamp(44px, 4.2vw, 102px);
   font-weight: var(--font-weight-medium);
   line-height: 1.06;
   letter-spacing: -2px;
   color: var(--clr-neutral-0);
-  max-width: 380px;
+  width: 14ch;
   text-wrap: balance;
 }
 
 .hero-text {
-  font-size: var(--font-size-5);
+  font-size: clamp(17px, 1.2vw, 30px);
+  width: 14ch;
   line-height: 1.65;
   max-width: 380px;
 }
@@ -321,7 +322,6 @@ body.menu-open .menu-overlay {
   }
 
   .hero-title {
-    font-size: var(--font-size-2);
     text-wrap: wrap;
   }
 

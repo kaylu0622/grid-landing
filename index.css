@@ -210,15 +210,14 @@ body.menu-open .menu-overlay {
   line-height: 1.06;
   letter-spacing: -2px;
   color: var(--clr-neutral-0);
-  width: 14ch;
+  max-width: 14ch;
   text-wrap: balance;
 }
 
 .hero-text {
   font-size: clamp(17px, 1.2vw, 30px);
-  width: 14ch;
+  max-width: 34ch;
   line-height: 1.65;
-  max-width: 380px;
 }
 
 /* ul列表 */
@@ -232,7 +231,7 @@ body.menu-open .menu-overlay {
 
 /* li */
 .stats-card {
-  padding: 32px;
+  padding: clamp(24px, 2.2vw, 56px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -251,10 +250,15 @@ body.menu-open .menu-overlay {
 }
 
 .stats-value {
-  font-size: var(--font-size-3);
+  font-size: clamp(36px, 2.5vw, 55px);
   font-weight: var(--font-weight-medium);
   line-height: 1.11;
   color: var(--clr-neutral-0);
+}
+
+.stats-icon {
+  width: clamp(32px, 2.2vw, 48px);
+  height: auto;
 }
 
 .stats-content {
@@ -264,13 +268,14 @@ body.menu-open .menu-overlay {
 }
 
 .stats-title {
-  font-size: var(--font-size-5);
+  font-size: clamp(17px, 1.2vw, 26px);
   font-weight: var(--font-weight-medium);
   line-height: 1.65;
   color: var(--clr-neutral-0);
 }
 
 .stats-text {
+  font-size: clamp(14px, 1vw, 22px);
   line-height: 1.42;
 }
 
@@ -298,6 +303,7 @@ body.menu-open .menu-overlay {
   }
 
   .stats-list {
+    border-left: none;
     border-top: 1px solid var(--clr-blue-400);
   }
 
@@ -340,5 +346,11 @@ body.menu-open .menu-overlay {
 
   .stats-list {
     grid-template-columns: repeat(1, 1fr);
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: start;
+    padding: 24px;
   }
 }
